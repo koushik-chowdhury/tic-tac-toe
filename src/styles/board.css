@@ -1,0 +1,23 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.square {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.square:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: scale(1.03);
+}
